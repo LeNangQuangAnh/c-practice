@@ -1,3 +1,8 @@
-*.o
-*.out
+# Executable
 main
+
+# Object files
+*.o
+
+# Dependency files
+*.d
